@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biswajit Hazra - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="hero">
+        <div class="container">
+            <h1>Biswajit Hazra</h1>
+            <h2>Aspiring Azure DevOps Engineer</h2>
+            <div class="contact-links">
+                <a href="mailto:biswajithazra133@gmail.com">biswajithazra133@gmail.com</a>
+                <span>|</span>
+                <span>+91 7980138058</span>
+                <span>|</span>
+                <a href="https://github.com/biswajit134">GitHub</a>
+                <span>|</span>
+                <a href="https://www.linkedin.com/in/biswajit-hazra-382780212/">LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <nav id="navbar">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education & Certs</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="about" class="section">
+            <h2 class="section-title">Profile Summary</h2>
+            <p>Aspiring Azure DevOps Engineer with a solid foundation in cloud-native technologies and infrastructure automation. Skilled in Azure Services (App Services, Functions, Key Vault) and version control using Git. Hands-on experience with Kubernetes (AKS) orchestration and infrastructure as code (Terraform). Committed to implementing modern DevOps practices, including automated monitoring with Azure Monitor and proactive troubleshooting to ensure environment stability.</p>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Version Control & CI/CD</h3>
+                    <p>Git, GitHub, Jenkins, GitHub Actions, ArgoCD</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Containers & Orchestration</h3>
+                    <p>Docker, Kubernetes (AKS)</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Infrastructure & Cloud</h3>
+                    <p>Terraform, Ansible, Azure</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <p>Python, Bash</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="project-card">
+                <h3>Zero-Downtime Container Deployment (AKS)</h3>
+                <p><strong>Focus:</strong> Docker, Kubernetes (AKS), and Azure Container Registry (ACR).</p>
+                <ul>
+                    <li><strong>Situation:</strong> A microservices-based application was experiencing downtime during updates because the entire service had to be restarted to apply new code.</li>
+                    <li><strong>Task:</strong> Containerize the application and deploy it to Azure Kubernetes Service (AKS) to enable zero-downtime rolling updates.</li>
+                    <li><strong>Action:</strong> Created Dockerfiles for the services and set up a pipeline to build and push images to Azure Container Registry (ACR). Authored Kubernetes manifest files (Deployments and Services) and implemented a Rolling Update strategy. Configured Liveness and Readiness probes to ensure traffic only hit healthy pods.</li>
+                    <li><strong>Result:</strong> Enabled Zero-Downtime deployments, allowing the team to release updates during business hours without affecting end-users.</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Automated Enterprise DevSecOps Platform</h3>
+                <ul>
+                    <li><strong>Situation:</strong> Needed a secure, scalable deployment model for a microservices app.</li>
+                    <li><strong>Task:</strong> Build a fully automated pipeline with "Security-First" guardrails.</li>
+                    <li><strong>Action:</strong> Developed multi-stage YAML pipelines in Azure DevOps, utilizing Terraform for infrastructure and AKS for orchestration. Integrated SonarQube and Trivy for automated security gates.</li>
+                    <li><strong>Result:</strong> Achieved 100% automated provisioning and reduced security vulnerabilities in production by 60% through pre-deployment scanning.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2 class="section-title">Education & Certifications</h2>
+            
+            <div class="edu-block">
+                <h3>Certifications</h3>
+                <ul>
+                    <li>Oracle Cloud Infrastructure 2025 Certified DevOps Professional</li>
+                    <li>Oracle Cloud Infrastructure 2025 Certified Architect Associate</li>
+                </ul>
+            </div>
+
+            <div class="edu-block">
+                <h3>College of Engineering & Management, Kolaghat | MAKAUT</h3>
+                <p>Bachelor of Technology in Computer Science and Engineering</p>
+                <p><strong>CGPA:</strong> 8.44 | 2020-2024</p>
+            </div>
+
+            <div class="edu-block">
+                <h3>Bantra Madhusudan Palchowdhury High School | WBCHSE</h3>
+                <p>Higher Secondary Education</p>
+                <p><strong>Academic Score:</strong> 80% | Howrah, West Bengal (2020)</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Biswajit Hazra. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
